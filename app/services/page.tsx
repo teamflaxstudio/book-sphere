@@ -49,7 +49,7 @@ export default function ServicesPage() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div className="relative aspect-[4/3] overflow-hidden">
             <img 
-              src="https://images.unsplash.com/photo-1543005814-14b531a89b02?auto=format&fit=crop&q=80&w=1200" 
+              src="https://images.unsplash.com/photo-1568667256549-094345857637?q=80&w=715&auto=format&fit=crop" 
               alt="Research Lab" 
               className="object-cover w-full h-full grayscale"
             />

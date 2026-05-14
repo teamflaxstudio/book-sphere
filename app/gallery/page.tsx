@@ -5,7 +5,7 @@ import Image from "next/image";
 
 const galleryImages = [
   {
-    url: "https://images.unsplash.com/photo-1507842217351-584c71ed2704?auto=format&fit=crop&q=80&w=800",
+    url: "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=1470&auto=format&fit=crop",
     title: "The Main Hall",
     span: "col-span-1 md:col-span-2 md:row-span-2"
   },

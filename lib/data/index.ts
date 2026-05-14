@@ -34,7 +34,7 @@ export const books: Book[] = [
     id: "3",
     title: "To Kill a Mockingbird",
     author: "Harper Lee",
-    coverImage: "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&q=80&w=400",
+    coverImage: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&q=80&w=400",
     genre: "Classic",
     description: "A moving tale of racial injustice and the loss of innocence in the American South.",
     publishedYear: 1960,
@@ -44,7 +44,7 @@ export const books: Book[] = [
     id: "4",
     title: "The Hobbit",
     author: "J.R.R. Tolkien",
-    coverImage: "https://images.unsplash.com/photo-1621351123081-42ec947a7b8c?auto=format&fit=crop&q=80&w=400",
+    coverImage: "https://images.unsplash.com/photo-1628155930542-3c7a64e2c833?auto=format&fit=crop&q=80&w=400",
     genre: "Fantasy",
     description: "Bilbo Baggins, a hobbit, is swept into an epic quest to reclaim a stolen treasure.",
     publishedYear: 1937,
@@ -53,7 +53,7 @@ export const books: Book[] = [
     id: "5",
     title: "Pride and Prejudice",
     author: "Jane Austen",
-    coverImage: "https://images.unsplash.com/photo-1543005814-14b531a89b02?auto=format&fit=crop&q=80&w=400",
+    coverImage: "https://images.unsplash.com/photo-1763768861268-cb6b54173dbf?q=80&w=736&auto=format&fit=crop",
     genre: "Romance",
     description: "A witty exploration of manners, marriage, and misunderstandings in 19th-century England.",
     publishedYear: 1813,
@@ -71,7 +71,7 @@ export const books: Book[] = [
     id: "7",
     title: "Brave New World",
     author: "Aldous Huxley",
-    coverImage: "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=400",
+    coverImage: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=400",
     genre: "Dystopian",
     description: "A search for meaning in a technologically advanced but soulless future.",
     publishedYear: 1932,
@@ -81,7 +81,7 @@ export const books: Book[] = [
     id: "8",
     title: "The Odyssey",
     author: "Homer",
-    coverImage: "https://images.unsplash.com/photo-1519791883288-dc8bd696eca6?auto=format&fit=crop&q=80&w=400",
+    coverImage: "https://images.unsplash.com/photo-1580537659466-0a9bfa916a54?auto=format&fit=crop&q=80&w=400",
     genre: "Classic",
     description: "The epic journey of Odysseus returning home from the Trojan War.",
     publishedYear: -800,
@@ -108,7 +108,7 @@ export const events: Event[] = [
     location: "Main Hall",
     description: "Join us for an intimate evening of poetry readings by local authors.",
     category: "Literary",
-    image: "https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?auto=format&fit=crop&q=80&w=400",
+    image: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&q=80&w=400",
   },
   {
     id: "2",
@@ -118,7 +118,7 @@ export const events: Event[] = [
     location: "Kids Section",
     description: "A fun-filled hour of storytelling and activities for children aged 3-8.",
     category: "Children",
-    image: "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&q=80&w=400",
+    image: "https://images.unsplash.com/photo-1705660800046-2113f479369a?q=80&w=1470&auto=format&fit=crop",
   },
   {
     id: "3",
@@ -128,7 +128,7 @@ export const events: Event[] = [
     location: "Lecture Room A",
     description: "Explore the fascinating history and architecture of our historic library.",
     category: "Educational",
-    image: "https://images.unsplash.com/photo-1507842217351-584c71ed2704?auto=format&fit=crop&q=80&w=400",
+    image: "https://images.unsplash.com/photo-1491841573634-28140fc7ced7?auto=format&fit=crop&q=80&w=400",
   }
 ];
 
@@ -186,7 +186,7 @@ export const siteConfig = {
   contact: {
     address: "123 Academic Way, Booktown, BK 54321",
     phone: "(555) 123-4567",
-    email: "hello@bibliora.lib",
+    email: "hello@BookSphere.lib",
     hours: [
       { days: "Monday - Friday", time: "9:00 AM - 8:00 PM" },
       { days: "Saturday", time: "10:00 AM - 6:00 PM" },

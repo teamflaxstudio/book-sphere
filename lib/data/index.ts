@@ -66,6 +66,25 @@ export const books: Book[] = [
     genre: "Classic",
     description: "A teenager's journey through New York City as he struggles with the phoniness of the adult world.",
     publishedYear: 1951,
+  },
+  {
+    id: "7",
+    title: "Brave New World",
+    author: "Aldous Huxley",
+    coverImage: "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=400",
+    genre: "Dystopian",
+    description: "A search for meaning in a technologically advanced but soulless future.",
+    publishedYear: 1932,
+    featured: true,
+  },
+  {
+    id: "8",
+    title: "The Odyssey",
+    author: "Homer",
+    coverImage: "https://images.unsplash.com/photo-1519791883288-dc8bd696eca6?auto=format&fit=crop&q=80&w=400",
+    genre: "Classic",
+    description: "The epic journey of Odysseus returning home from the Trojan War.",
+    publishedYear: -800,
   }
 ];
 

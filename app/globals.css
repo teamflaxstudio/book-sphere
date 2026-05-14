@@ -49,25 +49,26 @@
 }
 
 :root {
-  --background: oklch(0.98 0.01 70);
-  --foreground: oklch(0.25 0.02 240);
-  --card: oklch(0.99 0.005 70);
+  /* Soft, antique library colors */
+  --background: oklch(0.99 0.005 70); /* Off-white/Cream */
+  --foreground: oklch(0.25 0.02 240); /* Deep Charcoal */
+  --card: oklch(1 0 0);
   --card-foreground: oklch(0.25 0.02 240);
-  --popover: oklch(0.99 0.005 70);
+  --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.25 0.02 240);
-  --primary: oklch(0.25 0.02 240);
-  --primary-foreground: oklch(0.98 0.01 70);
-  --secondary: oklch(0.92 0.01 240);
-  --secondary-foreground: oklch(0.25 0.02 240);
-  --muted: oklch(0.95 0.01 240);
+  --primary: oklch(0.25 0.04 220); /* Deep Oxford Blue/Teal */
+  --primary-foreground: oklch(0.99 0.005 70);
+  --secondary: oklch(0.95 0.01 220);
+  --secondary-foreground: oklch(0.25 0.04 220);
+  --muted: oklch(0.96 0.01 70);
   --muted-foreground: oklch(0.45 0.02 240);
-  --accent: oklch(0.85 0.05 85);
+  --accent: oklch(0.82 0.06 85); /* Aged Gold */
   --accent-foreground: oklch(0.25 0.02 240);
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.9 0.01 240);
-  --input: oklch(0.9 0.01 240);
-  --ring: oklch(0.25 0.02 240);
-  --radius: 0.5rem;
+  --border: oklch(0.92 0.01 70); /* Soft divider */
+  --input: oklch(0.92 0.01 70);
+  --ring: oklch(0.82 0.06 85);
+  --radius: 0.25rem; /* Sharper, more professional corners */
 }
 
 .dark {

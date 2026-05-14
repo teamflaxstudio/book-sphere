@@ -12,13 +12,13 @@ export default function AboutPage() {
             <Small className="text-accent uppercase tracking-[0.4em] font-bold mb-4 block">
               Our Heritage
             </Small>
-            <H1 className="mb-6">The Legacy of Bibliora</H1>
+            <H1 className="mb-6">The Legacy of BookSphere</H1>
             <Lead className="mb-8 font-serif italic text-xl">
               "A sanctuary for the mind, a gateway to the world."
             </Lead>
             <div className="space-y-6 text-muted-foreground leading-relaxed font-sans">
               <p>
-                Founded in 1924, Bibliora began as a private collection of rare 
+                Founded in 1924, BookSphere began as a private collection of rare 
                 manuscripts and historical volumes. Over the last century, it has 
                 transformed into a world-class academic institution.
               </p>

@@ -38,7 +38,7 @@ export default function GalleryPage() {
         <Small className="text-accent uppercase tracking-[0.4em] font-bold mb-4 block">
           Visual Archive
           </Small>
-          <H1 className="mb-6">The Soul of Bibliora</H1>
+          <H1 className="mb-6">The Soul of BookSphere</H1>
           <Lead className="max-w-2xl mx-auto italic">
             Experience the architectural beauty and quiet corners of our historic campus.
           </Lead>

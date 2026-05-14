@@ -21,7 +21,7 @@ export const ServiceShowcase = () => {
         </Small>
         <H2>More Than Just Books</H2>
         <Lead>
-          Bibliora provides the tools and environment needed for academic 
+          BookSphere provides the tools and environment needed for academic 
           excellence and community growth.
         </Lead>
       </div>

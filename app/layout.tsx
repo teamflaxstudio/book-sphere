@@ -15,7 +15,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Bibliora | Modern Academic Library",
+  title: "BookSphere | Modern Academic Library",
   description: "A sanctuary for readers, researchers, and curious minds.",
 };
 

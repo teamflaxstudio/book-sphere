@@ -27,7 +27,7 @@ export const Hero = () => {
             <span className="text-accent italic font-serif">Curated Knowledge</span>
           </H1>
           <Lead className="text-primary-foreground/70 mb-10 max-w-xl text-lg leading-relaxed border-l-2 border-accent/30 pl-6">
-            Step into Bibliora, where silence is respected and curiosity is rewarded. 
+            Step into BookSphere, where silence is respected and curiosity is rewarded. 
             Access over 50,000 volumes across five centuries.
           </Lead>
           <div className="flex flex-wrap gap-6 items-center">

@@ -23,7 +23,7 @@ export default function Home() {
           <H2 className="text-4xl mb-6">A Sanctuary for Curious Minds</H2>
           <Lead className="mb-8 text-primary/80">
             "The library is a place where you can lose your path and find your purpose. 
-            At Bibliora, we preserve the past to inspire the future."
+            At BookSphere, we preserve the past to inspire the future."
           </Lead>
           <Button variant="default" size="lg" className="rounded-none px-8">
             Become a Member

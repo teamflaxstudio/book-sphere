@@ -122,7 +122,7 @@ export const events: Event[] = [
   },
   {
     id: "3",
-    title: "History of Bibliora Seminar",
+    title: "History of BookSphere Seminar",
     date: "June 5, 2026",
     time: "2:00 PM - 4:00 PM",
     location: "Lecture Room A",
@@ -167,7 +167,7 @@ export const services: Service[] = [
 ];
 
 export const siteConfig = {
-  name: "Bibliora",
+  name: "BookSphere",
   description: "A sanctuary for readers, researchers, and curious minds.",
   navItems: [
     { title: "Home", href: "/" },

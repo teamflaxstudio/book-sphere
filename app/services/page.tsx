@@ -38,7 +38,7 @@ export default function ServicesPage() {
           <H1 className="mb-6">Beyond the Bookshelf</H1>
           <Lead className="max-w-2xl mx-auto italic">
             Discover the comprehensive academic and community services that make 
-            Bibliora a center for lifelong learning.
+            BookSphere a center for lifelong learning.
           </Lead>
         </div>
       </Section>
@@ -78,12 +78,12 @@ export default function ServicesPage() {
         <div className="max-w-2xl mx-auto">
           <H2>Become a Member</H2>
           <Lead className="mb-8">
-            Unlock the full potential of Bibliora with our tiered membership programs.
+            Unlock the full potential of BookSphere with our tiered membership programs.
           </Lead>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div className="p-6 border border-primary/20 bg-background/50 hover:bg-background transition-colors">
               <div className="text-xs font-bold tracking-widest mb-2 opacity-50">STANDARD</div>
-              <div className="text-2xl font-serif mb-4">Bibliora Card</div>
+              <div className="text-2xl font-serif mb-4">BookSphere Card</div>
               <ul className="text-xs text-muted-foreground space-y-2 mb-6 text-left list-disc list-inside">
                 <li>Borrow up to 5 books</li>
                 <li>Access to digital archive</li>

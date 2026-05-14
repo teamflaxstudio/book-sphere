@@ -115,4 +115,11 @@
   html {
     @apply font-sans;
   }
+  h1, h2, h3, h4, .font-serif {
+    font-family: var(--font-serif), serif;
+    letter-spacing: -0.02em;
+  }
+  p, div, span, button, input, textarea {
+    font-family: var(--font-sans), sans-serif;
+  }
 }

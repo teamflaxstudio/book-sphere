@@ -1,21 +1,22 @@
 import type { Metadata } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
+import { Libre_Baskerville, Montserrat } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 
-const inter = Inter({
-  variable: "--font-sans",
-  subsets: ["latin"],
-});
-
-const playfair = Playfair_Display({
+const serif = Libre_Baskerville({
+  weight: ["400", "700"],
   variable: "--font-serif",
   subsets: ["latin"],
 });
 
+const sans = Montserrat({
+  variable: "--font-sans",
+  subsets: ["latin"],
+});
+
 export const metadata: Metadata = {
-  title: "BookSphere | Modern Academic Library",
+  title: "Bibliora | Modern Academic Library",
   description: "A sanctuary for readers, researchers, and curious minds.",
 };
 
@@ -27,7 +28,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${playfair.variable} h-full antialiased`}
+      className={`${sans.variable} ${serif.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans">
         <Navbar />
@@ -37,4 +38,5 @@ export default function RootLayout({
     </html>
   );
 }
+
 
